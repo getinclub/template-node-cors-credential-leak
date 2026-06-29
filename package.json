@@ -1,0 +1,8 @@
+{
+  "name": "template-node-cors-credential-leak",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/cors.test.js",
+    "simulate": "node cors_monitor.js"
+  }
+}
